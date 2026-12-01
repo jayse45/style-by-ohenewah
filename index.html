@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Style By Ohenewah — Contemporary Women's Ready-to-Wear &amp; Bespoke | Accra, Ghana</title>
+  <meta name="description" content="Style By Ohenewah (#SBO) — Contemporary Ready-to-Wear, Bespoke, Made-to-Measure &amp; Personal Styling handcrafted in Dansoman, Accra, Ghana. True style never ends." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- =====================================================================
+       Sticky Transparent-to-Alabaster Header
+       ===================================================================== -->
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <!-- Left Navigation -->
+      <div style="display:flex;align-items:center;gap:14px;">
+        <button type="button" id="mobile-menu-open" class="mobile-menu-trigger" aria-label="Open menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+        </button>
+        <nav class="header-nav" aria-label="Primary navigation">
+          <a href="#shop-section" id="nav-shop-trigger" class="nav-link">Shop</a>
+          <button type="button" class="nav-link" data-filter-jump="Seasonal Drops">New In</button>
+          <a href="#services-section" class="nav-link">Bespoke &amp; Styling</a>
+          <a href="#studio-section" class="nav-link">Our Studio</a>
+        </nav>
+      </div>
+
+      <!-- Center Stacked Logo & Custom Butterfly-Needle Emblem -->
+      <a href="#top" class="brand-logo" aria-label="Style By Ohenewah Home">
+        <svg class="brand-mark-svg" viewBox="0 0 40 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- Symmetrical Butterfly Wings -->
+          <path d="M17.5 14.5C12.2 10.4 5.5 11.4 5.5 17.5C5.5 21.8 10.1 23.6 14.2 24.4C10.3 25.4 7.2 28.4 7.8 32.5C8.5 36.8 14.4 37.3 17.5 32.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M22.5 14.5C27.8 10.4 34.5 11.4 34.5 17.5C34.5 21.8 29.9 23.6 25.8 24.4C29.7 25.4 32.8 28.4 32.2 32.5C31.5 36.8 25.6 37.3 22.5 32.2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          <!-- Vertical Sewing Needle (eye at top, point at bottom) -->
+          <path d="M20 4V44" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/>
+          <ellipse cx="20" cy="8.5" rx="1.6" ry="3.2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="12.5" cy="18" r="1.4" fill="currentColor"/>
+          <circle cx="27.5" cy="18" r="1.4" fill="currentColor"/>
+        </svg>
+        <span class="brand-wordmark">
+          <span class="top-line">Style By</span>
+          <span class="main-line">Ohenewah</span>
+        </span>
+      </a>
+
+      <!-- Right Utilities: Currency Switcher + Search + Wishlist + Bag -->
+      <div class="header-utils">
+        <div class="currency-switcher" role="group" aria-label="Currency selector">
+          <button type="button" class="currency-btn active" data-currency="GHS">GHS ₵</button>
+          <button type="button" class="currency-btn" data-currency="USD">USD $</button>
+          <button type="button" class="currency-btn" data-currency="GBP">GBP £</button>
+        </div>
+
+        <button type="button" class="icon-btn" data-open-search aria-label="Search collection">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <circle cx="11" cy="11" r="7" />
+            <line x1="16.5" y1="16.5" x2="21" y2="21" />
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn" data-open-wishlist aria-label="Open wishlist">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+          </svg>
+          <span class="count-badge tabular-nums" data-wish-count>0</span>
+        </button>
+
+        <button type="button" class="icon-btn" data-open-bag aria-label="Open shopping bag">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M6 7h12l1 13H5L6 7z" />
+            <path d="M9 7V5a3 3 0 0 1 6 0v2" />
+          </svg>
+          <span class="count-badge tabular-nums" data-bag-count>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Desktop Mega Menu -->
+  <div id="mega-menu" class="mega-menu" role="region" aria-label="Shop categories">
+    <div class="container mega-grid">
+      <div>
+        <div class="mega-col-title">Collections</div>
+        <ul class="mega-links">
+          <li><button type="button" data-filter-jump="All">Shop All Pieces</button></li>
+          <li><button type="button" data-filter-jump="Ready-to-Wear">Ready-to-Wear (RTW)</button></li>
+          <li><button type="button" data-filter-jump="Ankara Prints">Contemporary Ankara</button></li>
+          <li><button type="button" data-filter-jump="Co-ords &amp; Sets">Co-ords &amp; Tailored Sets</button></li>
+          <li><button type="button" data-filter-jump="Kente &amp; Occasion">Kente &amp; Occasion</button></li>
+          <li><button type="button" data-filter-jump="Seasonal Drops">Seasonal Capsule Drops</button></li>
+        </ul>
+      </div>
+      <div>
+        <div class="mega-col-title">Atelier Services</div>
+        <ul class="mega-links">
+          <li><button type="button" data-open-bespoke="Bespoke">Bespoke Creations</button></li>
+          <li><button type="button" data-open-bespoke="Made to Measure">Made to Measure (Local &amp; Diaspora)</button></li>
+          <li><button type="button" data-open-bespoke="Made to Order">Made to Order</button></li>
+          <li><button type="button" data-open-bespoke="Style Consultation">Style Consultation</button></li>
+          <li><button type="button" data-open-bespoke="Personal Styling">Personal Styling</button></li>
+        </ul>
+      </div>
+      <a href="#shop-section" class="mega-feature" data-filter-jump="Co-ords &amp; Sets">
+        <img src="images/prod-ivory-peplum.jpg" alt="Ohenewah Ivory Peplum Set" />
+        <div class="mega-feature-caption">New Collection</div>
+      </a>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       Main Content — 9 Christie-Brown-Inspired Sections
+       ===================================================================== -->
+  <main id="top">
+
+    <!-- Section 1: Full-Bleed Campaign Hero Slideshow -->
+    <section class="hero-section" aria-label="Featured Campaigns">
+      <div id="hero-slides"></div>
+      <div id="hero-dots" class="hero-dots"></div>
+    </section>
+
+    <!-- Section 2: Editorial Manifesto Banner ("IN HER ELEMENT") -->
+    <section class="manifesto-banner" aria-label="Brand Manifesto">
+      <img src="images/manifesto-banner.jpg" alt="Style By Ohenewah burgundy and ivory wrap dress in Accra courtyard" />
+      <div class="manifesto-scrim"></div>
+      <div class="container">
+        <div class="manifesto-copy">
+          <p class="eyebrow" style="margin-bottom:10px;opacity:0.9;">Accra · Made in Ghana</p>
+          <h2 class="font-display manifesto-title">In Her Element</h2>
+          <p class="manifesto-text">
+            We craft beautiful, comfortable, high-class ready-to-wear and bespoke clothing that celebrates the contemporary modern woman—from Dansoman-Accra to London, New York, and Dubai.
+          </p>
+          <button type="button" class="editorial-link" data-filter-jump="All">Shop Now</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Best Sellers Editorial Header Strip -->
+    <section class="bestsellers-header-banner" aria-label="Best Sellers Banner">
+      <img src="images/bestsellers-banner.jpg" alt="Three Ghanaian models wearing Style By Ohenewah best sellers" />
+      <div class="bestsellers-scrim"></div>
+      <div class="bestsellers-heading-wrap">
+        <h2 class="font-display">Best Sellers</h2>
+        <p class="eyebrow">Her Favorites · Ready-to-Wear &amp; Made to Order</p>
+      </div>
+    </section>
+
+    <!-- Section 4: Interactive 4-Column Shop & Best Sellers Grid -->
+    <section id="shop-section" class="shop-section" aria-label="Shop Collection">
+      <div class="container">
+        <div class="shop-toolbar">
+          <div class="filter-tabs" role="tablist" aria-label="Filter collection">
+            <button type="button" class="filter-tab active" data-category-tab="All">All</button>
+            <button type="button" class="filter-tab" data-category-tab="Ready-to-Wear">Ready-to-Wear</button>
+            <button type="button" class="filter-tab" data-category-tab="Ankara Prints">Ankara Prints</button>
+            <button type="button" class="filter-tab" data-category-tab="Co-ords &amp; Sets">Co-ords &amp; Sets</button>
+            <button type="button" class="filter-tab" data-category-tab="Kente &amp; Occasion">Kente &amp; Occasion</button>
+            <button type="button" class="filter-tab" data-category-tab="Seasonal Drops">Seasonal Drops</button>
+          </div>
+
+          <div class="shop-sort-wrap">
+            <label for="shop-sort">Sort:</label>
+            <select id="shop-sort" class="shop-sort-select">
+              <option value="featured">Curated Order</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="product-grid" class="product-grid"></div>
+      </div>
+    </section>
+
+    <!-- Section 5: 3-Column Full-Bleed Category Photo Banners -->
+    <section class="category-banners" aria-label="Shop by Category">
+      <button type="button" class="category-tile" data-filter-jump="Ankara Prints">
+        <img src="images/prod-ankara-halter.jpg" alt="Contemporary Ankara Ready-to-Wear" />
+        <div class="category-tile-scrim"></div>
+        <div class="category-tile-content">
+          <h3 class="font-display">Ready-to-Wear</h3>
+          <span class="editorial-link">Shop Dresses</span>
+        </div>
+      </button>
+
+      <button type="button" class="category-tile" data-filter-jump="Kente &amp; Occasion">
+        <img src="images/prod-kente-gown.jpg" alt="Bespoke and Kente Occasion Wear" />
+        <div class="category-tile-scrim"></div>
+        <div class="category-tile-content">
+          <h3 class="font-display">Bespoke &amp; Kente</h3>
+          <span class="editorial-link">Discover Occasion</span>
+        </div>
+      </button>
+
+      <button type="button" class="category-tile" data-filter-jump="Co-ords &amp; Sets">
+        <img src="images/prod-ivory-peplum.jpg" alt="Tailored Co-ords and Sets" />
+        <div class="category-tile-scrim"></div>
+        <div class="category-tile-content">
+          <h3 class="font-display">Co-ords &amp; Sets</h3>
+          <span class="editorial-link">Explore Tailoring</span>
+        </div>
+      </button>
+    </section>
+
+    <!-- Section 6: Seasonal Capsule Drop Banner -->
+    <section class="capsule-banner" aria-label="Seasonal Drops">
+      <img src="images/hero-ankara.jpg" alt="Style By Ohenewah Seasonal Capsule Drop" />
+      <div class="capsule-scrim"></div>
+      <div class="capsule-content">
+        <p class="eyebrow">Limited Capsule Releases · #SBO</p>
+        <h2 class="font-display">Seasonal Drops &amp; Prints</h2>
+        <button type="button" class="editorial-link" data-filter-jump="Seasonal Drops">Shop The Drop</button>
+      </div>
+    </section>
+
+    <!-- Section 7: 2-Column Editorial Service Split + 6 Official Services Matrix -->
+    <section id="services-section" aria-label="Atelier Services">
+      <div class="services-split">
+        <div class="service-banner">
+          <img src="images/prod-woven-fugu.jpg" alt="Bespoke and Made to Measure tailoring" />
+          <div class="service-banner-scrim"></div>
+          <div class="service-banner-content">
+            <p class="eyebrow">Tailored For You</p>
+            <h3 class="font-display">Bespoke &amp; Made To Measure</h3>
+            <button type="button" class="editorial-link" data-open-bespoke="Bespoke">Book An Appointment</button>
+          </div>
+        </div>
+
+        <div class="service-banner">
+          <img src="images/prod-scarlet-ivory.jpg" alt="Personal Styling and Style Consultation" />
+          <div class="service-banner-scrim"></div>
+          <div class="service-banner-content">
+            <p class="eyebrow">In-Studio &amp; Virtual Diaspora</p>
+            <h3 class="font-display">Personal Styling &amp; Consultation</h3>
+            <button type="button" class="editorial-link" data-open-bespoke="Style Consultation">Schedule Session</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="services-matrix">
+        <div class="container">
+          <div class="services-matrix-head">
+            <div>
+              <p class="eyebrow" style="color:var(--burgundy);margin-bottom:6px;">The House Offerings</p>
+              <h2 class="font-display">Six Signature Services</h2>
+            </div>
+            <button type="button" class="btn-burgundy" data-open-bespoke="Made to Measure">Book Studio / Virtual Fitting</button>
+          </div>
+          <div id="services-grid" class="services-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Heritage & Dansoman Studio Bento Grid -->
+    <section id="studio-section" class="heritage-section" aria-label="Heritage and Studio">
+      <div class="container heritage-bento">
+        <!-- Left Large Monochrome Heritage Card -->
+        <article class="heritage-main-card">
+          <img src="images/atelier-heritage.jpg" alt="Style By Ohenewah designer at the Accra atelier cutting table" />
+          <div class="heritage-main-scrim"></div>
+          <div class="heritage-main-content">
+            <span class="eyebrow">Our Heritage · #TrueStyleNeverEnds</span>
+            <h2 class="font-display">Made In Ghana, Worn Everywhere</h2>
+            <p>
+              Rooted in Kumasi craftsmanship and sculpted in Dansoman, Accra, Style By Ohenewah blends rich Ghanaian textiles with clean modern silhouettes—cut, pinned, and finished for women across Ghana and the global diaspora.
+            </p>
+            <button type="button" class="editorial-link" data-open-bespoke="Style Consultation">Meet The Atelier</button>
+          </div>
+        </article>
+
+        <!-- Right Stacked Studio + Pop-Up + GCYE Credibility Cards -->
+        <div class="heritage-stack">
+          <article class="studio-card">
+            <div class="studio-card-media">
+              <img src="images/studio-dansoman.jpg" alt="Style By Ohenewah Dansoman Showroom Interior" />
+            </div>
+            <div class="studio-card-body">
+              <div>
+                <p class="eyebrow" style="color:var(--burgundy);margin-bottom:6px;">Visit Our Showroom</p>
+                <h3 class="font-display">The Dansoman Studio</h3>
+                <p style="font-size:13px;color:var(--ink-muted);margin-top:8px;">
+                  Akpaki Street, Dansoman Estate<br />Accra, Ghana
+                </p>
+              </div>
+              <div class="gps-chip">
+                <span>GhanaPostGPS: <strong>GA-537-3440</strong></span>
+                <button type="button" class="gps-copy-btn" data-copy-gps>Copy</button>
+              </div>
+              <div style="display:flex;flex-wrap:wrap;gap:10px;">
+                <a href="https://maps.google.com/?q=Dansoman+Akpaki+Street+Accra+Ghana" target="_blank" rel="noopener" class="btn-outline" style="padding:9px 14px;font-size:10px;">Directions</a>
+                <button type="button" class="btn-primary" style="padding:9px 14px;font-size:10px;" data-open-bespoke="Style Consultation">Book Visit</button>
+              </div>
+            </div>
+          </article>
+
+          <div class="mini-cards-row">
+            <article class="info-bento-card">
+              <div>
+                <p class="eyebrow" style="color:var(--burgundy);margin-bottom:6px;">Accra Showcases</p>
+                <h4 class="font-display">Pop-Up Fairs &amp; Trunk Shows</h4>
+                <p style="margin-top:8px;">Catch our RTW racks live at Accra creator fairs including <strong>#umbcxfair</strong> and <strong>#sidehustleconnect</strong>.</p>
+              </div>
+              <a href="https://www.tiktok.com/@stylebyohenewah" target="_blank" rel="noopener" class="editorial-link" style="align-self:flex-start;">Watch On TikTok</a>
+            </article>
+
+            <article class="info-bento-card burgundy-tint">
+              <div>
+                <p class="eyebrow" style="opacity:0.85;margin-bottom:6px;">Verified Enterprise</p>
+                <h4 class="font-display">GCYE Member Brand</h4>
+                <p style="margin-top:8px;">Registered in the Ghana Chamber of Young Entrepreneurs directory (Garments, Textiles &amp; Leather).</p>
+              </div>
+              <a href="https://wa.me/233500250995" target="_blank" rel="noopener" class="editorial-link" style="align-self:flex-start;">WhatsApp Concierge</a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Section 9: Christie Brown Staggered Woven Strip + 5-Column Cream Footer -->
+  <div class="woven-divider" aria-hidden="true"></div>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4 class="footer-col-title">The House</h4>
+          <ul class="footer-links">
+            <li><a href="#studio-section">Our Heritage</a></li>
+            <li><a href="#studio-section">The Dansoman Studio</a></li>
+            <li><button type="button" data-open-bespoke="Bespoke">Bespoke &amp; Styling</button></li>
+            <li><a href="mailto:linkohenewah@live.com">linkohenewah@live.com</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Client Care</h4>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/233500250995" target="_blank" rel="noopener">WhatsApp: +233 50 025 0995</a></li>
+            <li><button type="button" data-open-bespoke="Made to Measure">Remote Diaspora Sizing</button></li>
+            <li><a href="#shop-section">Accra &amp; Global Shipping</a></li>
+            <li><button type="button" data-copy-gps>GPS: GA-537-3440 (Copy)</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Services</h4>
+          <ul class="footer-links">
+            <li><button type="button" data-filter-jump="Ready-to-Wear">Ready-to-Wear</button></li>
+            <li><button type="button" data-open-bespoke="Bespoke">Bespoke</button></li>
+            <li><button type="button" data-open-bespoke="Made to Measure">Made to Measure</button></li>
+            <li><button type="button" data-open-bespoke="Personal Styling">Personal Styling</button></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Follow</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.tiktok.com/@stylebyohenewah" target="_blank" rel="noopener">TikTok (@stylebyohenewah)</a></li>
+            <li><a href="https://www.instagram.com/stylebyohenewah/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://web.facebook.com/styleby.ohenewah/" target="_blank" rel="noopener">Facebook</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Sign Up For Email</h4>
+          <p class="newsletter-copy">
+            Join the #SBO inner circle for seasonal capsule drops, Accra pop-up dates, and private previews.
+          </p>
+          <form id="newsletter-form" class="newsletter-form">
+            <label for="newsletter-email" class="sr-only">Email address</label>
+            <input id="newsletter-email" type="email" required placeholder="Enter your email" />
+            <button type="submit">Subscribe</button>
+          </form>
+          <div id="newsletter-status" class="newsletter-status"></div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Style By Ohenewah (#SBO). Dansoman-Accra · GA-537-3440 · +233 50 025 0995</span>
+        <span>True Style Never Ends · Made in Ghana</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       Floating Christie Brown-Style Utilities + Mobile Bottom Bar
+       ===================================================================== -->
+  <button type="button" class="floating-wishlist-tab" data-open-wishlist aria-label="Open Wishlist">
+    ♥ Wishlist (<span class="tabular-nums" data-wish-count>0</span>)
+  </button>
+
+  <div class="floating-bottom-right">
+    <a href="https://wa.me/233500250995?text=Hello%20Style%20By%20Ohenewah!%20I%20would%20like%20to%20make%20an%20inquiry." target="_blank" rel="noopener" class="whatsapp-pill">
+      WhatsApp Studio
+    </a>
+    <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">↑</button>
+  </div>
+
+  <nav class="mobile-bottom-bar" aria-label="Mobile quick actions">
+    <a href="#shop-section" class="mobile-bar-btn">
+      <span>Shop</span>
+    </a>
+    <button type="button" class="mobile-bar-btn" data-open-bespoke="Bespoke">
+      <span>Bespoke</span>
+    </button>
+    <button type="button" class="mobile-bar-btn" data-open-wishlist>
+      <span>Wishlist (<span data-wish-count>0</span>)</span>
+    </button>
+    <button type="button" class="mobile-bar-btn" data-open-bag>
+      <span>Bag (<span data-bag-count>0</span>)</span>
+    </button>
+  </nav>
+
+  <!-- =====================================================================
+       Backdrop, Drawers & Interactive Modals
+       ===================================================================== -->
+  <div id="overlay-backdrop" class="backdrop"></div>
+
+  <!-- Mobile Left Drawer -->
+  <aside id="mobile-drawer" class="drawer left-drawer" aria-label="Mobile menu">
+    <div class="drawer-head">
+      <h3>Style By Ohenewah</h3>
+      <button type="button" id="mobile-menu-close" aria-label="Close menu" style="font-size:20px;">&times;</button>
+    </div>
+    <div class="drawer-body" style="display:flex;flex-direction:column;gap:18px;">
+      <div class="currency-switcher" style="display:inline-flex;align-self:flex-start;">
+        <button type="button" class="currency-btn active" data-currency="GHS">GHS ₵</button>
+        <button type="button" class="currency-btn" data-currency="USD">USD $</button>
+        <button type="button" class="currency-btn" data-currency="GBP">GBP £</button>
+      </div>
+      <button type="button" class="editorial-link" style="align-self:flex-start;" data-filter-jump="All">Shop All Collections</button>
+      <button type="button" class="editorial-link" style="align-self:flex-start;" data-filter-jump="Ankara Prints">Contemporary Ankara</button>
+      <button type="button" class="editorial-link" style="align-self:flex-start;" data-filter-jump="Co-ords &amp; Sets">Co-ords &amp; Sets</button>
+      <button type="button" class="editorial-link" style="align-self:flex-start;" data-filter-jump="Kente &amp; Occasion">Kente &amp; Occasion</button>
+      <button type="button" class="editorial-link" style="align-self:flex-start;" data-open-bespoke="Bespoke">Bespoke &amp; Personal Styling</button>
+      <a href="#studio-section" class="editorial-link" style="align-self:flex-start;" data-close-overlay>The Dansoman Studio</a>
+    </div>
+  </aside>
+
+  <!-- Slide-Out Bag Drawer -->
+  <aside id="bag-drawer" class="drawer" aria-label="Shopping Bag">
+    <div class="drawer-head">
+      <h3>Your Bag (<span class="tabular-nums" data-bag-count>0</span>)</h3>
+      <button type="button" data-close-overlay aria-label="Close bag" style="font-size:22px;">&times;</button>
+    </div>
+    <div id="bag-items" class="drawer-body"></div>
+    <div class="drawer-foot">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+        <span class="eyebrow">Subtotal</span>
+        <strong id="bag-subtotal" class="tabular-nums" style="font-size:16px;">₵0 GHS</strong>
+      </div>
+      <button type="button" id="bag-whatsapp-btn" class="btn-burgundy" style="width:100%;">Order via WhatsApp (050 0250 995)</button>
+      <button type="button" id="bag-checkout-demo-btn" class="btn-primary" style="width:100%;">Checkout Demo (MoMo / Card)</button>
+    </div>
+  </aside>
+
+  <!-- Slide-Out Wishlist Drawer -->
+  <aside id="wishlist-drawer" class="drawer" aria-label="Wishlist">
+    <div class="drawer-head">
+      <h3>Wishlist (<span class="tabular-nums" data-wish-count>0</span>)</h3>
+      <button type="button" data-close-overlay aria-label="Close wishlist" style="font-size:22px;">&times;</button>
+    </div>
+    <div id="wishlist-items" class="drawer-body"></div>
+  </aside>
+
+  <!-- Product Detail Modal (PDP) -->
+  <div id="pdp-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="pdp-title">
+    <div class="modal-panel">
+      <button type="button" class="modal-close" data-close-overlay aria-label="Close product modal">&times;</button>
+      <div class="pdp-layout">
+        <div class="pdp-media">
+          <img id="pdp-img" src="" alt="" />
+        </div>
+        <div class="pdp-details">
+          <div>
+            <p id="pdp-category" class="eyebrow" style="color:var(--ink-muted);margin-bottom:6px;"></p>
+            <h2 id="pdp-title" class="font-display pdp-title"></h2>
+            <p id="pdp-price" class="pdp-price tabular-nums" style="margin-top:8px;"></p>
+          </div>
+
+          <p id="pdp-desc" style="font-size:13px;color:var(--ink-muted);line-height:1.6;"></p>
+
+          <!-- Standard RTW vs Custom Measurements Toggle -->
+          <div>
+            <p class="eyebrow" style="margin-bottom:8px;">Select Fit Option</p>
+            <div class="fit-mode-toggle">
+              <button type="button" class="fit-mode-btn active" data-fit-mode="standard">Standard Size (XS–3XL)</button>
+              <button type="button" class="fit-mode-btn" data-fit-mode="custom">Custom Measurements</button>
+            </div>
+          </div>
+
+          <div id="pdp-standard-wrap">
+            <div id="pdp-size-pills" class="size-pills"></div>
+          </div>
+
+          <div id="pdp-custom-wrap" style="display:none;">
+            <div class="measurements-grid">
+              <div class="field-group">
+                <label for="m-bust">Bust (inches)</label>
+                <input id="m-bust" type="text" placeholder="e.g. 36" />
+              </div>
+              <div class="field-group">
+                <label for="m-waist">Waist (inches)</label>
+                <input id="m-waist" type="text" placeholder="e.g. 29" />
+              </div>
+              <div class="field-group">
+                <label for="m-hips">Hips (inches)</label>
+                <input id="m-hips" type="text" placeholder="e.g. 40" />
+              </div>
+              <div class="field-group">
+                <label for="m-length">Height / Dress Length</label>
+                <input id="m-length" type="text" placeholder="e.g. 5'6&quot; / 58 in" />
+              </div>
+            </div>
+            <p class="custom-fit-note" style="margin-top:10px;">
+              Made-to-measure garments are tailored specifically to your proportions at our Dansoman studio and are final sale.
+            </p>
+          </div>
+
+          <div class="pdp-actions">
+            <button type="button" id="pdp-add-bag" class="btn-primary">Add To Bag</button>
+            <button type="button" id="pdp-whatsapp-order" class="btn-burgundy">Order via WhatsApp</button>
+          </div>
+
+          <div class="pdp-accordions">
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger">
+                <span>Size Guide (Inches)</span>
+                <span>+</span>
+              </button>
+              <div class="accordion-panel">
+                <table class="size-table">
+                  <thead>
+                    <tr><th>Size</th><th>Bust</th><th>Waist</th><th>Hips</th></tr>
+                  </thead>
+                  <tbody id="pdp-size-chart-body"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger">
+                <span>Fabric &amp; Craftsmanship</span>
+                <span>+</span>
+              </button>
+              <div class="accordion-panel">
+                <p id="pdp-fabric"></p>
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger">
+                <span>Accra &amp; Worldwide Shipping</span>
+                <span>+</span>
+              </button>
+              <div class="accordion-panel">
+                <p id="pdp-leadtime"></p>
+                <p style="margin-top:6px;">Dispatch riders across Greater Accra. DHL Express worldwide to the UK, US, Canada, Europe &amp; Dubai.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bespoke & Personal Styling Booking Modal -->
+  <div id="bespoke-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="bespoke-modal-title">
+    <div class="modal-panel narrow" style="padding:clamp(24px,4vw,42px);">
+      <button type="button" class="modal-close" data-close-overlay aria-label="Close booking modal">&times;</button>
+      <p class="eyebrow" style="color:var(--burgundy);margin-bottom:6px;">Style By Ohenewah Atelier</p>
+      <h2 id="bespoke-modal-title" class="font-display" style="font-size:34px;line-height:1.05;margin-bottom:10px;">Book A Consultation</h2>
+      <p style="font-size:13px;color:var(--ink-muted);margin-bottom:22px;">
+        Visit our Dansoman studio (GA-537-3440) or book a virtual video fitting from the UK, US, or Dubai.
+      </p>
+
+      <form id="bespoke-form" style="display:grid;gap:14px;">
+        <div class="field-group">
+          <label for="b-name">Full Name</label>
+          <input id="b-name" type="text" required placeholder="Your name" />
+        </div>
+
+        <div class="field-group">
+          <label for="bespoke-service">Select Service</label>
+          <select id="bespoke-service">
+            <option value="Ready-to-Wear Clothing">Ready-to-Wear Clothing</option>
+            <option value="Bespoke">Bespoke</option>
+            <option value="Made to Measure">Made to Measure</option>
+            <option value="Made to Order">Made to Order</option>
+            <option value="Style Consultation">Style Consultation</option>
+            <option value="Personal Styling">Personal Styling</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label>Appointment Format</label>
+          <div style="display:flex;gap:16px;padding-top:4px;font-size:13px;">
+            <label style="display:flex;align-items:center;gap:6px;text-transform:none;letter-spacing:0;color:var(--ink);">
+              <input type="radio" name="consult-mode" value="In-Studio (Dansoman, Accra)" checked /> In-Studio (Dansoman)
+            </label>
+            <label style="display:flex;align-items:center;gap:6px;text-transform:none;letter-spacing:0;color:var(--ink);">
+              <input type="radio" name="consult-mode" value="Virtual Video Fitting (Diaspora)" /> Virtual Video (Diaspora)
+            </label>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="b-date">Preferred Date / Event Date</label>
+          <input id="b-date" type="date" />
+        </div>
+
+        <div class="field-group">
+          <label for="b-notes">Style, Fabric &amp; Occasion Notes</label>
+          <textarea id="b-notes" rows="3" placeholder="Tell us about the occasion, preferred fabric (Ankara, Kente, Silk), or measurements..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-burgundy" style="width:100%;">Request Appointment</button>
+      </form>
+
+      <div id="bespoke-success" style="display:none;padding:24px;background:var(--bg-cream);border:1px solid var(--border);margin-top:12px;">
+        <h3 class="font-display" style="font-size:24px;margin-bottom:8px;">Request Ready</h3>
+        <p style="font-size:13px;color:var(--ink-muted);margin-bottom:16px;">
+          Send your pre-filled consultation brief straight to our Dansoman studio on WhatsApp for instant confirmation.
+        </p>
+        <a id="bespoke-wa-confirm" href="#" target="_blank" rel="noopener" class="btn-burgundy">Send to WhatsApp (+233 50 025 0995)</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Search Modal -->
+  <div id="search-modal" class="modal" role="dialog" aria-modal="true" aria-label="Search collection">
+    <div class="modal-panel narrow" style="padding:28px;">
+      <button type="button" class="modal-close" data-close-overlay aria-label="Close search">&times;</button>
+      <p class="eyebrow" style="color:var(--burgundy);margin-bottom:8px;">Search #SBO</p>
+      <input id="search-input" type="search" placeholder="Search dresses, Ankara, Kente, co-ords..." style="width:100%;border:1px solid var(--ink);padding:12px 14px;background:var(--bg-white);outline:none;margin-bottom:14px;" />
+      <div id="search-results"></div>
+    </div>
+  </div>
+
+  <!-- Checkout Pitch Demo Modal (MoMo / Paystack Preview) -->
+  <div id="checkout-modal" class="modal" role="dialog" aria-modal="true" aria-label="Checkout preview">
+    <div class="modal-panel narrow" style="padding:clamp(24px,4vw,40px);">
+      <button type="button" class="modal-close" data-close-overlay aria-label="Close checkout">&times;</button>
+      <p class="eyebrow" style="color:var(--burgundy);margin-bottom:6px;">Local &amp; International Checkout</p>
+      <h2 class="font-display" style="font-size:32px;margin-bottom:8px;">Complete Your Order</h2>
+      <p style="font-size:13px;color:var(--ink-muted);margin-bottom:18px;">
+        Total Due: <strong id="checkout-total-label" class="tabular-nums" style="color:var(--ink);"></strong>
+      </p>
+
+      <form id="checkout-form" style="display:grid;gap:14px;">
+        <div class="field-group">
+          <label for="c-name">Recipient Name</label>
+          <input id="c-name" type="text" required placeholder="Ama Mensah" />
+        </div>
+        <div class="field-group">
+          <label for="c-location">Delivery Destination</label>
+          <select id="c-location">
+            <option>Accra Courier Dispatch (Same/Next Day)</option>
+            <option>Dansoman Studio Pickup (GA-537-3440)</option>
+            <option>Kumasi / Regional Delivery</option>
+            <option>International DHL Express (UK / US / Dubai)</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label for="c-payment">Payment Method (Paystack Integration Ready)</label>
+          <select id="c-payment">
+            <option>MTN Mobile Money (MoMo)</option>
+            <option>Telecel Cash</option>
+            <option>Visa / Mastercard (Diaspora &amp; Local)</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%;">Confirm Demo Order</button>
+      </form>
+
+      <div id="checkout-success" style="display:none;padding:22px;background:var(--bg-cream);border:1px solid var(--border);margin-top:10px;">
+        <h3 class="font-display" style="font-size:24px;margin-bottom:6px;">Demo Order Confirmed</h3>
+        <p style="font-size:13px;color:var(--ink-muted);">
+          In production, this connects straight to Paystack (MTN MoMo, Telecel Cash &amp; Visa/Mastercard) and sends an instant receipt to <strong>linkohenewah@live.com</strong>.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
